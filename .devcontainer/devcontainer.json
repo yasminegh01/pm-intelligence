@@ -1,0 +1,12 @@
+{
+  "name": "PM Intelligence Development",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    }
+  },
+  "forwardPorts": [8000, 5173],
+  "postCreateCommand": "python -m pip install --upgrade pip"
+}
+
